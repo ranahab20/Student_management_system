@@ -1,0 +1,341 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*styling nav*/
+nav{
+    background-color:#53629E;
+    position: fixed;
+    width: 100%;
+}
+.flex_nav{
+    display: flex;
+    list-style-type: none;
+    justify-content: space-between;
+    padding-top: 10px;
+}
+nav a{
+    text-decoration: none;
+    padding: 0px 20px;
+    cursor: pointer;
+}
+.flex_nav a{
+    font-size: 20px;
+}
+.flex_nav li:first-child{
+    margin-right: auto;
+}
+/*styling sidebar*/
+.sidebar{
+    position:fixed;
+    background-color: rgba(245, 245, 220, 0.183);
+    top:0;
+    right:0;
+    width:300px ;
+    height:100vh;
+    backdrop-filter: blur(10px);
+    list-style-type: none;
+    padding: 20px;
+    font-size: 24px;
+    text-align: center;
+    z-index: 999;
+    display: none;
+}
+.sidebar li{
+    padding:25px;  
+}
+.close-btn{
+    text-align: left;
+}
+/*styling main sectoin*/
+.main-sec{
+    min-height: 100vh;
+    background-color:#D6F4ED;
+    color: #3f215b;
+}
+.main-sec .section-content{
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.main-sec .about{
+
+    font-size: 30px;
+    display: flex;
+    flex-direction: column;
+}
+.head-style{
+    margin-bottom: 200px;
+    margin-top: 50px;
+}
+.about h2{
+    padding: 10px;
+}
+
+.detail *{
+    padding: 15px;
+}
+#btn{
+    padding: 15px;
+    margin-left: 15px;
+    border-radius: 50px;
+    font-size: 18px;
+    background-color:rgb(186, 165, 216);
+}
+#btn:hover{
+    background-color: #53629E;
+}
+.main-sec img{
+    max-width:500px ;
+    height: auto;
+}
+/*features section*/
+.features{
+    padding-top: 50px;
+    background-color: #473472;
+    font-size: 25px;
+}
+.feature-title{
+    text-align: center;
+    color:#D6F4ED;
+    font-size: 35px;
+}
+.count-features{
+    display: flex;
+    flex-wrap: nowrap;
+}
+.list1{
+    padding: 50px;
+    text-align: center;
+}
+.item{
+    padding: 10px;
+    display: flex;
+    
+}
+.icon{
+    padding: 30px 30px 0 30px;
+}
+.icon img{
+    height: auto;
+    width: 40px;
+}
+.item h5{
+    font-size: 30px;
+}
+.item p{
+    padding: 7px;
+}
+.animation img{
+    height: auto;
+    max-width: 400px;
+    margin-top: 100px;
+}
+/*opinions section*/
+.opinions{
+    background-color: #D6F4ED;
+}
+.container{
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    font-size: 25px;
+    border:solid 2px #3f215b;
+    justify-content: center;
+    align-items: center;
+    overflow-x: scroll;
+    
+}
+.container::-webkit-scrollbar{
+    width: 0;
+}
+.card{
+    min-width: 300px;
+    background-color: #87BAC3;
+    border-radius: 20px;
+    box-shadow:2px 2px 10px #53629E;
+    padding: 30px;
+    height: 200px;
+}
+.card i{
+ font-size: 18px;   
+}
+/*footer section*/
+footer {
+    background-color: #473472; 
+    color: #D6F4ED;           
+    padding: 20px 40px;
+    }
+
+    .footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    }
+
+    .footer-section {
+    flex: 1;
+    min-width: 200px;
+    margin: 10px;
+    }
+
+    .footer-section h4 {
+    color: #87BAC3; 
+    margin-bottom: 10px;
+    }
+
+    .footer-section ul {
+    list-style: none;
+    padding: 0;
+    }
+
+    .footer-section ul li {
+    margin: 5px 0;
+    }
+
+    .footer-section ul li a {
+    color: #D6F4ED;
+    text-decoration: none;
+    }
+
+    .footer-section ul li a:hover {
+    color: #53629E; 
+    }
+
+    .footer-bottom {
+    text-align: center;
+    margin-top: 20px;   
+    border-top: 1px solid #53629E;
+    padding-top: 10px;
+    font-size: 14px;
+color: #D6F4ED;
+    }
+
+/*styling Form page*/
+    .body-form{
+        padding: 0;
+        margin: 0;
+        min-height: 90vh;
+    }
+    .form{
+        background-color: aliceblue;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: auto;
+        width: 400px;
+        height: 500px;
+        margin-top: 60px;
+        box-shadow:2px 2px 10px #53629E;
+        border-radius: 20px;
+        padding: 40px;
+        font-size: 20px;
+    }
+    .body-form h1{
+        text-align: center;
+        margin-bottom: 100px;
+    }
+    .body-form input{
+        width: 100%;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 20px;
+        outline:none;
+        border: none;
+        background-color: rgba(227, 226, 227, 0.622);
+    }
+    .body-form .form-btn{
+        width: 100%;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 20px;
+        outline:none;
+        border: none;
+        background-color:#3f215b;
+        cursor: pointer;            
+        transition: background-color 0.3s ease; 
+    }
+    .body-form .form-btn:active {
+        background-color: #2a143d;  
+}
+.body-form {
+    background: linear-gradient(-45deg, #87BAC3, #53629E, #3f215b, #2a143d);
+    background-size: 400% 400%;
+    animation: gradientBG 15s ease infinite;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+@keyframes gradientBG {
+    0% {background-position: 0% 50%;}
+    50% {background-position: 100% 50%;}
+    100% {background-position: 0% 50%;}
+}
+
+
+/*keyFrames define the movement*/
+.icon img {
+    animation: floatUpDown 2s ease-in-out infinite;
+}
+
+/* Keyframes define the movement */
+@keyframes floatUpDown {
+  0%   { transform: translateY(0); }     
+  50%  { transform: translateY(-10px); } 
+  100% { transform: translateY(0); }     
+}
+
+
+/*making responsive*/
+@media screen and (max-width:1099px){
+    .section-content{
+        overflow: hidden;
+        text-align: center;
+    }
+    .about{
+        margin: auto;
+    }
+    .school{
+        margin: auto;
+    }
+    /*features section*/
+    .count-features{
+        flex-wrap: wrap;
+    }
+
+}
+@media screen and (max-width:479px){
+    *{
+        overflow-x: hidden;
+    }
+    .main-sec img{
+        max-width: 100%;
+    }
+    .animation img{
+        max-width: 100%;
+    }
+    .detail{
+        max-width: 100%;
+    }
+}
+/*@media screen and (min-width:481px){
+    .sidebar{
+        width:70%;
+    }
+}
+@media screen and (min-width:1024px){
+    .sidebar{
+        width:20%;
+    }
+    .flex_nav li:first-child{
+    margin-right: auto;
+    font-size: 30px;
+}
+}
